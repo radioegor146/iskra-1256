@@ -2454,7 +2454,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin input inverted
 				(at -10.16 -5.08 0)
 				(length 2.54)
 				(name "Eb"

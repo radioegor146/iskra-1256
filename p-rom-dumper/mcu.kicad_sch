@@ -2107,8 +2107,28 @@
 		(uuid "e8cbb78c-eb62-44ed-83bc-7b78e71a6e31")
 	)
 	(no_connect
+		(at 120.65 68.58)
+		(uuid "1162cb4c-933f-40fd-a403-2848170ece1b")
+	)
+	(no_connect
+		(at 156.21 48.26)
+		(uuid "4b3cec22-4b03-4878-b6c5-bb8172a39268")
+	)
+	(no_connect
 		(at 133.35 40.64)
 		(uuid "66bd361f-19a8-4834-a8de-eabbe6d27166")
+	)
+	(no_connect
+		(at 120.65 71.12)
+		(uuid "8cdcef7b-bcac-4357-8cd1-9193b30dfdb1")
+	)
+	(no_connect
+		(at 156.21 86.36)
+		(uuid "dc83da8c-527f-4aac-b1f8-a32ff1aa7fe3")
+	)
+	(no_connect
+		(at 120.65 66.04)
+		(uuid "ec4deba5-4f5b-4485-8bfe-e9f948316af7")
 	)
 	(wire
 		(pts

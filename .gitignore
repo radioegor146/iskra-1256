@@ -44,3 +44,4 @@ fp-info-cache
 .DS_Store
 
 docs/
+!docs/nomenclature.md
