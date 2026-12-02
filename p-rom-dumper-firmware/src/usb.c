@@ -2,8 +2,8 @@
 
 #include <ch32v10x.h>
 #include <ch32v10x_usb.h>
-#include <debug.h>
 #include <stdbool.h>
+#include <debug.h>
 #include <string.h>
 
 #define USB_PACKET_SIZE 64
@@ -12,8 +12,8 @@
 #define USB_BULK_TRANSFER 0x02
 #define USB_CONFIG_SIZE (9 + 9 + 7 + 7)
 #define USB_ENGLISH 0x0409
-#define USB_PRIVATE_TEST_VENDOR_ID 0x1209
-#define USB_PRIVATE_TEST_PRODUCT_ID 0x0001
+#define USB_PRIVATE_TEST_VENDOR_ID 0xE146
+#define USB_PRIVATE_TEST_PRODUCT_ID 0x00E1
 #define USB_STRING_TYPE (USB_DESCR_TYP_STRING << 8)
 #define USB_READ_DEVICE (USB_REQ_TYP_IN << 8)
 #define USB_READ_INTERFACE ((USB_REQ_TYP_IN | USB_REQ_RECIP_INTERF) << 8)

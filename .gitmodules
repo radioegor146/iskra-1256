@@ -1,0 +1,4 @@
+[submodule "p-rom-dumper-firmware/wlink"]
+	path = p-rom-dumper-firmware/wlink
+	url = https://github.com/vklachkov-contrib/wlink.git
+	branch = fix-everything
