@@ -45,3 +45,4 @@ fp-info-cache
 
 docs/*
 !docs/nomenclature.md
+!docs/text-encoding.md
